@@ -1,4 +1,4 @@
-# FinTech AI Notebook 📊
+# FinTech AI Notebook - Fraud Detection 📊
 
 ## 🧒 A Kid-Friendly Guide to the Robot Bank Guard
 
